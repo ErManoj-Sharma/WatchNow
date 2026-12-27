@@ -820,7 +820,6 @@ export default function PlayerScreen() {
                       setAudioPickerOpen((o) => !o);
                     }).catch(() => undefined);
                   } else {
-                    const tracks = player.availableAudioTracks;
                     setAudioPickerOpen((o) => !o);
                   }
                 }}
